@@ -1,0 +1,337 @@
+
+/* =================================
+   SHIKSHA - ROMANTIC NEW YEAR WEBSITE
+================================= */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* MAIN BACKGROUND */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Georgia', serif;
+
+    background: radial-gradient(
+        circle at top,
+        #392052,
+        #170d29,
+        #080510
+    );
+
+    color: white;
+    overflow: hidden;
+}
+
+/* WELCOME SCREEN */
+#welcome {
+    text-align: center;
+    padding: 30px;
+    animation: fadeIn 2s ease;
+}
+
+/* MAIN HEADING */
+h1 {
+    font-size: 48px;
+    color: #ffd98e;
+    margin-bottom: 25px;
+
+    text-shadow:
+        0 0 10px #ffb6c1,
+        0 0 25px #e65c9c;
+}
+
+/* SUB HEADING */
+h2 {
+    font-size: 35px;
+    color: #ffb6d5;
+    margin-bottom: 20px;
+}
+
+/* PARAGRAPH */
+p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #e8d9f5;
+    margin-bottom: 25px;
+}
+
+/* BUTTON DESIGN */
+button {
+    padding: 15px 30px;
+
+    border: 1px solid #ffd98e;
+    border-radius: 30px;
+
+    background: linear-gradient(
+        45deg,
+        #a83279,
+        #e65c9c
+    );
+
+    color: white;
+    font-size: 17px;
+    font-family: Georgia, serif;
+
+    cursor: pointer;
+    transition: 0.3s;
+
+    box-shadow: 0 0 20px #e65c9c;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 35px #ff80b5;
+}
+
+/* JOURNEY SCREEN */
+.hidden {
+    display: none;
+}
+
+#journey {
+    text-align: center;
+    padding: 30px;
+    animation: fadeIn 2s ease;
+}
+
+#journey h1 {
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+#journey h2 {
+    margin-top: 20px;
+}
+
+/* GLOWING HEART */
+.heart {
+    font-size: 90px;
+
+    animation: heartbeat 1.2s infinite;
+
+    filter: drop-shadow(
+        0 0 20px #ff4d88
+    );
+}
+
+/* FADE ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HEARTBEAT ANIMATION */
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.25);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    #journey h1 {
+        font-size: 29px;
+    }
+
+    button {
+        font-size: 15px;
+        padding: 13px 22px;
+    }
+}
+
+/* FAVOURITE PERSON */
+
+#favouritePerson {
+    text-align: center;
+    padding: 25px;
+    animation: fadeIn 2s ease;
+}
+
+.person-card {
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 35px 25px;
+
+    border: 1px solid #ffd98e;
+    border-radius: 20px;
+
+    background: linear-gradient(
+        145deg,
+        #44204e,
+        #1b102b
+    );
+
+    box-shadow: 0 0 30px #e65c9c;
+}
+
+.person-heart {
+    font-size: 85px;
+    animation: heartbeat 1.2s infinite;
+}
+
+.person-card h2 {
+    margin-top: 20px;
+    color: #ffb6d5;
+}
+
+.person-card h3 {
+    color: #ffd98e;
+    margin-top: 25px;
+}
+
+.special-text {
+    color: #ffb6d5;
+    font-size: 20px;
+}
+
+/* PHOTO GALLERY */
+
+#gallery {
+    text-align: center;
+    padding: 25px;
+    animation: fadeIn 1.5s ease;
+    max-height: 100vh;
+    overflow-y: auto;
+}
+
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 30px auto;
+}
+
+.photo-card {
+    width: 220px;
+    padding: 12px;
+
+    background: #fff0e8;
+    border: 2px solid #ffd98e;
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px #e65c9c;
+    transition: 0.4s;
+}
+
+.photo-card:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.photo-card h3 {
+    color: #a83279;
+    margin-top: 12px;
+    font-size: 17px;
+}
+
+@media (max-width: 600px) {
+    .gallery-container {
+        flex-direction: column;
+    }
+
+    .photo-card {
+        width: 250px;
+    }
+}
+
+
+/* STEP 5 - NEW YEAR CELEBRATION */
+
+#finalSurprise {
+    text-align: center;
+    padding: 30px;
+    animation: fadeIn 2s ease;
+}
+
+.firework {
+    font-size: 65px;
+    animation: fireworkAnimation 1.5s infinite;
+}
+
+.final-heading {
+    font-size: 48px;
+    color: #ffd98e;
+    text-shadow: 0 0 25px #ff80b5;
+    animation: glow 2s infinite alternate;
+}
+
+.shiksha-name {
+    color: #ffb6d5;
+    font-size: 38px;
+    margin: 20px;
+}
+
+.final-heart {
+    font-size: 75px;
+    animation: heartbeat 1.2s infinite;
+}
+
+.final-message {
+    max-width: 500px;
+    margin: 25px auto;
+    line-height: 1.8;
+}
+
+#finalSurprise h3 {
+    color: #ffd98e;
+    margin: 20px;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #ff80b5;
+    }
+    to {
+        text-shadow: 0 0 35px #ff1493;
+    }
+}
+
+@keyframes fireworkAnimation {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.3) rotate(10deg);
+    }
+}
